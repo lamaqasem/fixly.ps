@@ -1,0 +1,6 @@
+node_modules/
+fixly.sqlite
+.env
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
